@@ -1,0 +1,14 @@
+# Bỏ qua file cấu hình nhạy cảm
+wp-config.php
+
+# Bỏ qua toàn bộ theme
+wp-content/themes/*
+
+# Bỏ qua thư mục uploads (media) để repo không bị quá nặng
+wp-content/uploads/
+
+# Bỏ qua các thư mục cache, upgrade và file log
+wp-content/upgrade/
+wp-content/cache/
+.DS_Store
+*.log
